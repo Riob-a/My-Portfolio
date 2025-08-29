@@ -45,7 +45,7 @@ const projects = [
         frontend: "https://github.com/Riob-a/Art-portfoilo",
         backend: "https://github.com/Riob-a/Art-portfoilo-backend",
         stack: ['Next.js', 'Flask', 'PostgreSQL'],
-        link: "https://art-portfoilo.vercel.app/",
+        link: "https://derrick-55-ongwae.vercel.app/",
     },
 ];
 
