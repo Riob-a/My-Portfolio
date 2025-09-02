@@ -39,7 +39,7 @@ const projects = [
     {
         title: 'Art Portfolio ',
         slug: 'art-portfolio',
-        imageUrl: '/art-portfolio1.jpg',
+        imageUrl: '/art-portfolio.jpg',
         description: 'A full-stack Next.js art portfolio with Flask for the database.',
         details: 'Features a PostgreSQL database.',
         frontend: "https://github.com/Riob-a/Art-portfoilo",
