@@ -13,8 +13,8 @@
 
 /* theme toggle */
 .theme-toggle {
-  background: #6d3e9a;
-  color: #FFBFC9;
+  /* background: #FFBFC9; */
+  color: #6d3e9a;
   position: fixed;
   bottom: 1.5rem;
   right: 1.5rem;
@@ -25,7 +25,7 @@
   z-index: 1000;
 }
 .dark-mode .theme-toggle {
-  background: #2a52a1;
+  /* background: #2a52a1; */
   color: #049f9f;
 }
 /* end */

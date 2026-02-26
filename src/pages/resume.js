@@ -1,4 +1,5 @@
 import Navbar from '../components/Navbar'
+import { motion } from 'framer-motion'
 import Link from 'next/link'
 
 export default function About() {
@@ -19,11 +20,14 @@ export default function About() {
                                     { year: "| 2022", role: "Kenyatta National Hospital", desc: "Industrial attache" },
                                     { year: "| 2021", role: "Kenya Technical Trainers Institute", desc: "Industrial attache" }
                                 ].map((item, i) => (
-                                    <div key={i} className="about  p-4 shadow">
+                                    <motion.div key={i} className="about  p-4 shadow"
+                                        whileHover={{ scale: 1.05 }}
+                                        transition={{ type: 'spring', stiffness: 300, damping: 20 }}
+                                    >
                                         <p className="font-semibold">{item.year}</p>
                                         <p className="card-p font-bold">{item.role}</p>
                                         <p className="card-p">{item.desc}</p>
-                                    </div>
+                                    </motion.div>
                                 ))}
                             </div>
                         </div>
@@ -96,20 +100,36 @@ export default function About() {
                             <h3 className="text-xl font-semibold mb-4">/. Education</h3>
                             <div className="space-y-4 ">
 
-                                <div className="col-cards p-4" data-aos="fade-right" data-aos-duration="800" data-aos-delay="400">
+                                <motion.div
+                                    className="col-cards p-4"
+                                    // data-aos="fade-right"
+                                    // data-aos-duration="800"
+                                    // data-aos-delay="400"
+
+                                    whileHover={{ scale: 1.05 }}
+                                    transition={{ type: 'spring', stiffness: 300, damping: 20 }}
+                                >
                                     <p className="font-semibold">| 2024</p>
                                     <p><strong>Moringa</strong></p>
                                     <p>Software Development</p>
                                     <p>Grade: (A - Pass)</p>
-                                </div>
+                                </motion.div>
 
-                                <div className="col-cards p-4" data-aos="fade-right" data-aos-duration="800" data-aos-delay="400">
+                                <motion.div
+                                    className="col-cards p-4"
+                                    // data-aos="fade-right"
+                                    // data-aos-duration="800"
+                                    // data-aos-delay="400"
+
+                                    whileHover={{ scale: 1.05 }}
+                                    transition={{ type: 'spring', stiffness: 300, damping: 20 }}
+                                >
                                     <p className="font-semibold">| 2020 - 2023</p>
                                     <p><strong>Nairobi National Polytechnic</strong></p>
                                     <p>Information Communication Technology</p>
                                     <p>Grade: (Credit)</p>
-                                </div>
-                                
+                                </motion.div>
+
                             </div>
                         </div>
                     </section>
@@ -120,13 +140,15 @@ export default function About() {
                 <section className='col-cards m-2 mt-8 mb-8' data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
                     <div className=" text-center">
                         <h3 className="text-xl font-semibold mb-4">/. C.V</h3>
-                        <a
+                        <motion.a
                             href="/DERRICK RIOBA ONGWAE Software - engineer(C).pdf"
                             download
                             className="inline-block button"
+                            whileHover={{ scale: 1.05 }}
+                            transition={{ type: 'spring', stiffness: 300, damping: 20 }}
                         >
                             Download C.V
-                        </a>
+                        </motion.a>
                     </div>
                 </section>
             </section>

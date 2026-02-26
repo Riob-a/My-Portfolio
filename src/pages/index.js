@@ -53,10 +53,10 @@ export default function Home() {
       <section className="p-8 mb-8">
         <div className=" main-index flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
           <div>
-            <h1 className="text-2xl font-bold mb-1" data-aos="fade-up">
+            <h1 className="text-2xl font-bold mb-1" data-aos="fade-in">
               <b className="logo-2">Welcome.</b>
             </h1>
-            <p className="text-base" data-aos="fade-up" data-aos-delay="200">
+            <p className="text-base" data-aos="fade-in" data-aos-delay="200">
               Feel free to explore.
             </p>
           </div>
@@ -67,7 +67,7 @@ export default function Home() {
             <Link
               href="/projects"
               className="p-link inline-block px-6 py-2 rounded-md"
-              data-aos="fade-right"
+              data-aos="fade-in"
               data-aos-delay="400"
             >
               [ View Projects ]
