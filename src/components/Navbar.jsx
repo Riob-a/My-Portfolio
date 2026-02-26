@@ -47,7 +47,11 @@ export default function Navbar() {
     `link ${pathname === path ? 'active-link' : ''}`;
 
   return (
-    <nav className="navbar p-4 flex justify-between items-center relative">
+    <motion.nav
+      className="navbar p-4 flex justify-between items-center relative"
+    // whileHover={{ scale: 1.05 }}
+    // transition={{ type: 'spring', stiffness: 300, damping: 20 }}
+    >
       <Link
         className={`${linkClasses('/')} logo text-l font-bold flex items-center gap-2`}
         data-aos="fade-in"
@@ -133,6 +137,6 @@ export default function Navbar() {
           </motion.div>
         )}
       </AnimatePresence>
-    </nav>
+    </motion.nav>
   );
 }
